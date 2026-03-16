@@ -1,0 +1,54 @@
+{
+  "users": [
+    {
+      "id": "12d1cc25-5c88-493c-813f-6a077b7d1698",
+      "name": "张三",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "846949a8-ac97-4a35-8b6c-62abfce7be34",
+      "name": "李四",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "41965b42-c6dd-4df8-a31f-98dcbb26a026",
+      "name": "王五",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "3dfbdf3c-9415-4a37-a150-16012d9f6d8a",
+      "name": "赵六",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "3b75af37-7e7a-4fe7-a245-4445c9076227",
+      "name": "钱七",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "5dbb264a-5ce9-4bad-bb6a-51a341d0105e",
+      "name": "孙八",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "ee8288a8-0f89-4764-9c3e-f1ce32d3f34a",
+      "name": "周九",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    },
+    {
+      "id": "82aa3148-e0f7-45e4-8ff3-4be8d56d4822",
+      "name": "吴十",
+      "avatar": null,
+      "created_at": "2026-03-16T12:30:42.201Z"
+    }
+  ],
+  "scores": [],
+  "dailyLimits": {}
+}
